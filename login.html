@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login Page</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#fce4ec;
+    text-align:center;
+    padding-top:100px;
+}
+
+.box{
+    background:white;
+    width:300px;
+    margin:auto;
+    padding:30px;
+    border-radius:15px;
+}
+
+input{
+    width:90%;
+    padding:10px;
+    margin:10px;
+}
+
+button{
+    background:#e91e63;
+    color:white;
+    padding:10px 30px;
+    border:none;
+    border-radius:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Login</h2>
+
+<input type="text" placeholder="Enter Name">
+
+<input type="password" placeholder="Enter Password">
+
+<br>
+
+<button onclick="login()">Login</button>
+
+</div>
+
+
+<script>
+
+function login(){
+    window.location.href="dashboard.html";
+}
+
+</script>
+
+
+</body>
+</html>
